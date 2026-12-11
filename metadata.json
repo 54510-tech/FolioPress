@@ -1,0 +1,6 @@
+{
+  "name": "FolioPress",
+  "description": "Privacy-first document conversion and interactive PDF editing studio for Word, Excel, PowerPoint, images, and PDF files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
